@@ -43,66 +43,66 @@
                     <a href="/book_consult" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Book Consultation}</a>
                 </li>
             </ul>
-        </header>
+        </header
 
         <div class="container mt-5">
             <form id="consult-form" data-secret="{{ client_secret }}" 
-                action="{{ url_for('submit_consultation') }}" method="post" enctype="multipart/form-data" class="bg-black bg-opacity-75 p-3" 
-                style="border: 1px solid white;">
+                action="{{ url_for('submit_consultation') }}" method="post" enctype="multipart/form-data" class="bg-white p-3" 
+                style="border: 1px solid green;">
                 <div class="row justify-content-center">
-                    <h1 class="text-center text-white fw-bold hidden-right">BOOK A CONSULTATION</h1>
+                    <h1 class="text-center text-dark fw-bold hidden-right">BOOK A CONSULTATION</h1>
                     <div class="col-xl-4 mb-3 hidden-left">
-                        <label for="first_name" class="form-label text-white hidden-right">First Name:</label>
+                        <label for="first_name" class="form-label text-dark hidden-right">First Name:</label>
                             <div class="input-group">
                                 <span class="input-group-text"><i class="bi bi-person-fill text-dark"></i></span>
-                                <input type="text" class="form-control-md text-white hidden-right" style="background-color: black;" id="first_name" name="first_name" required>
+                                <input type="text" class="form-control-md text-dark hidden-right" style="border: 1px solid rgb(122, 232, 13);" id="first_name" name="first_name" required>
                             </div>
                     </div>
                     <div class="col-xl-4 mb-3 hidden-left">
-                        <label for="last_name" class="form-label text-white hidden-right">Last Name:</label>
+                        <label for="last_name" class="form-label text-dark hidden-right">Last Name:</label>
                             <div class="input-group">
                                 <span class="input-group-text"><i class="bi bi-person-fill text-dark"></i></span>
-                                <input type="text" class="form-control-md text-white hidden-right" style="background-color: black;" id="last_name" name="last_name" required>
+                                <input type="text" class="form-control-md text-dark hidden-right" style="border: 1px solid rgb(122, 232, 13);" id="last_name" name="last_name" required>
                             </div>
                     </div>
                     <div class="col-xl-4 mb-3 hidden-left">
-                        <label for="email" class="form-label text-white hidden-right">Email address:</label>
+                        <label for="email" class="form-label text-dark hidden-right">Email address:</label>
                             <div class="input-group">
                                 <span class="input-group-text"><i class="bi bi-envelope-fill text-dark"></i></span>
-                                <input type="email" class="form-control-md text-white hidden-right" style="background-color: black;" id="email" name="email" required>
+                                <input type="email" class="form-control-md text-dark hidden-right" style="border: 1px solid rgb(122, 232, 13);" id="email" name="email" required>
                             </div>
                     </div>
                 </div>
                 <div class="row justify-content-center">
                     <div class="col-xl-4 mb-3 hidden-right">
-                        <label for="phone" class="form-label text-white hidden-right">Phone Number:</label>
+                        <label for="phone" class="form-label text-dark hidden-right">Phone Number:</label>
                             <div class="input-group">
                                 <span class="input-group-text"><i class="bi bi-telephone-fill text-dark"></i></span>
-                                <input type="tel" class="form-control-md text-white hidden-right" style="background-color: black;" id="phone" name="phone" required>
+                                <input type="tel" class="form-control-md text-dark hidden-right" style="border: 1px solid rgb(122, 232, 13);" id="phone" name="phone" required>
                             </div>
                     </div>
                     <div class="col-xl-4 mb-3 hidden-left">
-                        <label for="date" class="form-label text-white hidden-right">Date:</label>
+                        <label for="date" class="form-label text-dark hidden-right">Date:</label>
                         <div class="input-group">
                             <span class="input-group-text"><i class="bi bi-calendar-check"></i></span>
-                            <input type="date" class="form-control-md text-white hidden-right" style="background-color: black;" id="date" name="date" required>
+                            <input type="date" class="form-control-md text-dark hidden-right" style="border: 1px solid rgb(122, 232, 13);" id="date" name="date" required>
                         </div>
                     </div>
                     <div class="col-xl-4 mb-3 hidden-right">
-                        <label for="time" class="form-label text-white hidden-right">Consult Time:</label>
+                        <label for="time" class="form-label text-dark hidden-right">Consult Time:</label>
                             <div class="input-group">
                                 <span class="input-group-text"><i class="bi bi-clock"></i></span>
-                                <input type="time" class="form-control-lg text-white hidden-right" style="background-color: black;" id="time" name="time" required>
+                                <input type="time" class="form-control-lg text-dark hidden-right" style="border: 1px solid rgb(122, 232, 13);" id="time" name="time" required>
                             </div>
                     </div>
                 </div>
                 <div class="row justify-content-start">
                     <div class="col-xl-8 hidden-left">
-                        <label for="booking_message" class="form-label text-white hidden-right">Reason for Booking:</label>
+                        <label for="booking_message" class="form-label text-dark hidden-right">Reason for Booking:</label>
                             <div class="input-group">
                                 <span class="input-group-text"><i class="bi bi-chat-dots"></i></span>
-                                <textarea name="booking_message" rows="5" cols="50" class="form-control-lg text-white hidden-right" 
-                                    style="background-color: black;" id="book_message" required>
+                                <textarea name="booking_message" rows="5" cols="50" class="form-control-lg text-dark hidden-right" 
+                                    style="border: 1px solid rgb(122, 232, 13);" id="book_message" required>
                                 </textarea>
                             </div>
                     </div>
@@ -111,17 +111,17 @@
                 <!-- File Upload Section -->
                 <div class="row justify-content-center mt-3">
                     <div class="col-xl-8 hidden-left">
-                        <label for="project_file" class="form-label text-white hidden-right">Upload Project Details (.pdf, .jpg, .png):</label>
+                        <label for="project_file" class="form-label text-dark hidden-right">Upload Project Details (.pdf, .jpg, .png):</label>
                         <div class="input-group">
                             <span class="input-group-text"><i class="bi bi-file-earmark-arrow-up-fill text-dark"></i></span>
-                            <input type="file" class="form-control text-white hidden-right" style="background-color: black;" id="project_file" name="project_file" accept=".pdf, image/jpeg, image/png">
+                            <input type="file" class="form-control text-dark hidden-right" style="border: 1px solid rgb(122, 232, 13);" id="project_file" name="project_file" accept=".pdf, image/jpeg, image/png">
                         </div>
                     </div>
                 </div>
 
                 <!-- Stripe Payment Section -->
                 <div class="row justify-content-center mt-4 mb-4 border-top border-secondary pt-3">
-                    <h4 class="text-center text-white fw-bold hidden-right">Consultation Fee Payment ($50.00)</h4>
+                    <h4 class="text-center text-dark fw-bold hidden-right">Consultation Fee Payment ($50.00)</h4>
                     <div class="col-xl-8 mb-3">
                         <!-- Stripe will inject the secure iframe here -->
                         <div id="card-element" class="form-control p-3 bg-dark border-secondary"></div>
@@ -132,8 +132,8 @@
                 
                 <!-- Form Buttons -->
                 <div class="text-center mt-4">
-                    <button type="submit" class="btn btn-outline-light me-2">Subscribe</button>
-                    <button type="reset" class="btn btn-outline-light">Clear</button>
+                    <button type="submit" class="btn me-2" style="background-color: rgb(122, 232, 13);">Subscribe</button>
+                    <button type="reset" class="btn" style="background-color: rgb(122, 232, 13);">Clear</button>
                 </div>
             </form>
         </div>
