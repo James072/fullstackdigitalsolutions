@@ -23,21 +23,25 @@ def home():
     # This makes your base up.railway.app URL load your home page directly
     return render_template("index.html")
 
-@app.route("/definition")
-def definition():
-    return render_template("definition.html")
-
-@app.route("/websites")
-def websites():
-    return render_template("websites.html")
-
-@app.route("/apps")
-def apps():
-    return render_template("apps.html")
+@app.route("/client_services")
+def client_services():
+    return render_template("client_services.html")
 
 @app.route("/creative_labs")
 def creative_labs():
     return render_template("creative_labs.html")
+
+@app.route("/about")
+def definition():
+    return render_template("about.html")
+
+@app.route("/contact")
+def contact():
+    return render_template("contact.html")
+
+@app.route("/loadless_demo")
+def loadless_demo():
+    return render_template("loadless_demo.html")
 
 
 # (Make sure 'book_consult' matches the exact function name of your booking route)

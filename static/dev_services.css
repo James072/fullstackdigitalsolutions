@@ -10,7 +10,7 @@
     background-repeat: no-repeat;
     background-size: cover;
     background-attachment: fixed;
-    font-size: 18pt;
+    font-size: 14pt;
 
 }
 
@@ -179,4 +179,59 @@ a:active {
 
 #gram_link:hover {
     color: orange;
+}
+
+#linkedin_link_2 {
+    color: green;
+}
+
+#book_link_2 {
+    color: green;
+}
+
+#gram_link_2 {
+    color: green;
+}
+
+:root {
+    --gold: #C9A84C;
+    --deep: #0A0A0F;
+    --mid: #12121A;
+    --light: #E8E4D9;
+    --muted: #8A8578;
+    --accent: #1A3A5C;
+}
+/* ── VIDEOS ── */
+.video-wrap {
+  position: relative;
+  background: #000;
+  border: 1px solid rgba(201,168,76,0.2);
+  overflow: hidden;
+}
+
+.video-wrap video {
+  width: 100%;
+  display: block;
+  max-height: 300px;
+  object-fit: contain;
+}
+
+.video-label {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.58rem;
+  letter-spacing: 0.2em;
+  color: var(--gold);
+  padding: 8px 12px;
+  background: rgba(10,10,15,0.9);
+  border-top: 1px solid rgba(201,168,76,0.15);
+}
+.video-grid { gap: 20px; }
+.video-section-title {
+    font-family: 'Space Mono', monospace;
+    font-size: 1.25rem;
+    letter-spacing: 0.25em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    margin-top: 50px;
 }

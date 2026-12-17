@@ -18,26 +18,293 @@
         <script defer src="{{ url_for('static', filename='script.js') }}"></script>
     </head>
     <body id="intro">
-        <div class="container mt-5" style="overflow-x: hidden;">
-            <div class="row justify-content-center align-items-center">
-                <div class="col">
-                    <img src="{{ url_for('static', filename='images/fullstack_DSDA_logo3.gif') }}" alt="full stack digital solutions and data automation logo" 
-                        class="img-fluid hidden-left" width="700">
-                </div>
-                <div class="col-xl-6 text-center text-white border-1 bg-black bg-opacity-75 hidden-right" style="-webkit-text-stroke: .3px black; font-size: 16pt;">
-                    <h2 class="fw-bold text-center hidden-right" style="color: orange;">
-                        Full Stack Digital Solutions
-                    </h2>
-                    The mission of Full Stack Digital Solutions is to provide high-quality, efficient, 
-                    custom-tailored web and software solutions to meet the needs of Small to Medium Enterprises (SMEs), organizations and 
-                    individual operations.  Our creative method is to combine technology, data modernization, and artistic design to deliver exceptional 
-                    results that exceed client expectations.
-                    <br>
-                    <button class="btn btn-sm" style="background-color: orange;"><a href="/definition" class="text-dark text-decoration-none">
-                        Enter Site</a>
-                    </button>  
+
+        <header>
+            <ul class="nav justify-content-center mt-5 gap-3 hidden-left">
+                <li class="nav-item">
+                    <a href="/" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Home}</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/client_services" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Client Services}</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/creative_labs" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Creative Labs}</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/about" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{About Us}</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/contact" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Contact}</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/book_consult" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Book Consultation}</a>
+                </li>
+            </ul>
+        </header>
+
+        <section id="sect_1">
+            <div class="container mt-5" style="overflow-x: hidden;">
+                <div class="row justify-content-center align-items-center">
+                    <div class="col">
+                        <img src="{{ url_for('static', filename='images/fullstack_DSDA_logo3.gif') }}" alt="full stack digital solutions and data automation logo" 
+                            class="img-fluid hidden-left" width="700">
+                    </div>
+                    <div class="col-xl-6 text-center bg-white hidden-right" style="-webkit-text-stroke: .3px black; font-size: 16pt; 
+                        border: 4px solid green;">
+                        <h2 class="fw-bold text-center hidden-right" style="color:rgb(122, 232, 13);">
+                            YOUR VISION. OUR EXPERTISE. REAL SOLUTIONS
+                        </h2>
+                        Full Stack Digital Solutions provides businesses with affordable digital services while developing innovative technology 
+                        designed to solve real-world problems.  
+                    </div>
                 </div>
             </div>
-        </div>
+        </section>
+
+        <script>
+            var why = "<em>*Solution-based development</em> "
+                + "<br><em>*Affordable digital solutions</em> "
+                + "<br><em>*Practical technology</em> "
+                + "<br><em>*Personalized customer service and support.</em> "
+                + "<br><br>Have an idea? Let's build it together. "
+                + "<br><button class='btn btn-sm fw-bold mt-3 mb-3 w-25' style='background-color: rgb(122, 232, 13);'><a href='#sect_2' class='text-dark text-decoration-none'>Get Started</a></button>"
+
+            function showWhy() {
+                document.getElementById("whyCol").innerHTML = why;
+            }
+        </script>
+
+        <section id="sect_2">
+            <div class="container mt-5" style="overflow-x: hidden;">
+                <div class="row cards-row gap-3 justify-content-center mt-5">
+                    <!-- Card 1 -->
+                    <div class="col-xl-4 text-center bg-white mb-5 hidden-left" style="border: 4px solid green;">
+                        <div class="custom-card h-100 d-flex flex-column">
+                            <h4 class="card-title-text fw-bold text-center hidden-left" style="color:rgb(122, 232, 13); 
+                                -webkit-text-stroke: .3px black;">
+                                Client Services
+                            </h4>
+                            <p class="card-label"><img src="/static/images/fullstack_DSDA_logo3.gif" class="figure-img img-fluid mx-auto d-block 
+                                hidden-left" style="width: 300px;">
+                            </p>
+                            <p class="card-quote text-start fw-bold hidden-left">
+                                Turn your business ideas into a professional digital presence.<br>
+                                <ul class="fw-bold text-start hidden-left">
+                                    <li>Website Development</li>
+                                    <li>SEO</li>
+                                    <li>Custom Applications</li>
+                                    <li>Site/App Maintenance</li>
+                                </ul>
+                            </p>
+                            <div class="text-center">
+                                <button class="btn btn-sm mb-3 w-50" style="background-color: rgb(122, 232, 13);">
+                                    <a href="/client_services" class="text-dark fw-bold text-decoration-none">
+                                        Explore Client Services
+                                    </a>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="col-xl-4 text-center bg-white mb-5 hidden-right" style="border: 4px solid green;">
+                        <div class="custom-card h-100 d-flex flex-column">
+                            <h4 class="card-title-text fw-bold text-center hidden-right" style="color:rgb(122, 232, 13); 
+                                -webkit-text-stroke: .3px black;">
+                                Creative Labs
+                            </h4>
+                            <p class="card-label"><img src="/static/images/creative_labs1-1.png" alt="picture of full stack creative labs logo" 
+                                class="figure-img img-fluid mx-auto d-block hidden-right" style="width: 333px;">
+                            </p>
+                            <p class="card-quote text-start fw-bold hidden-right">
+                                Explore technology products and innovative software solutions developed by FSDS.
+                                <ul class="fw-bold text-start hidden-right">
+                                    <li>AI-powered Applications</li>
+                                    <li>Proprietary Software</li>
+                                    <li>Product Demonstrations</li>
+                                    <li>Technology Development</li>
+                                </ul>
+                            </p>
+                            <div class="text-center">
+                                <button class="btn btn-sm mb-3 w-50" style="background-color: rgb(122, 232, 13);">
+                                    <a href="/creative_labs" class="text-dark fw-bold text-decoration-none">
+                                        Explore Creative Labs
+                                    </a>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sect_3">
+            <div class="container bg-white mt-5 mb-5" style="border: 4px solid green; overflow-x: hidden;">
+                <div class="row justify-content-center align-items-center mt-3">
+                    <h4 class="fw-bold text-center hidden-left" style="color:rgb(122, 232, 13); -webkit-text-stroke: .3px black;">
+                        Websites
+                    </h4>
+                    <div class="col-xl-3 mb-3 text-center hidden-left">
+                        <img src="/static/images/techwrld_1.JPG" alt="picture of tech world website home page" 
+                            class="figure-img img-fluid mx-auto d-block border-1 hidden-right" style="box-shadow: 0px 5px 5px #000000;">
+                        <img src="/static/images/techwrld_7.JPG" alt="picture of tech world website product page" 
+                            class="figure-img img-fluid mx-auto d-block border-1 hidden-right" style="box-shadow: 0px 5px 5px #000000;">
+                        <img src="/static/images/techwrld_16.JPG" alt="picture of tech world website admin dashboard" 
+                            class="figure-img img-fluid mx-auto d-block border-1 hidden-right" style="box-shadow: 0px 5px 5px #000000;">
+                    </div>
+                    <div class="col-xl-3 mb-3 text-center hidden-left">
+                        <img src="/static/images/downtown_11.JPG" alt="picture of tech world downtown diner website specials page" 
+                            class="figure-img img-fluid mx-auto d-block border-1 hidden-right" style="box-shadow: 0px 5px 5px #000000;">
+                        <img src="/static/images/downtown_12.JPG" alt="a second picture of downtown diner website specials page" 
+                            class="figure-img img-fluid mx-auto d-block border-1 hidden-right" style="box-shadow: 0px 5px 5px #000000;">
+                        <img src="/static/images/downtown_16.JPG" alt="picture of downtown diner website order page" 
+                            class="figure-img img-fluid mx-auto d-block border-1 hidden-right" style="box-shadow: 0px 5px 5px #000000;">
+                    </div>
+                </div>
+                <hr style="color: green">
+                <div class="row justify-content-center align-items-center mt-3">
+                    <h4 class="fw-bold text-center hidden-right" style="color:rgb(122, 232, 13); -webkit-text-stroke: .3px black;">
+                        Logos
+                    </h4>
+                    <div class="col-xl-3 hidden-left">
+                        <img src="/static/images/diner_logo_700.gif" alt="downtown diner logo" class="figure-img img-fluid mx-auto d-block hidden-left" 
+                            style="width: 300px;">
+                    </div>
+                    <div class="col-xl-3 hidden-right">
+                        <img src="/static/images/tech_world_logo_502.gif" alt="tech world logo" class="figure-img img-fluid mx-auto d-block mt-5 pt-2 
+                            ms-4 hidden-right" style="width: 400px;">
+                    </div>
+                    <div class="col-xl-3 hidden-right">
+                        <img src="/static/images/bespoke_omaha_logo.gif" alt="downtown diner logo" class="figure-img img-fluid mx-auto d-block hidden-right" 
+                            style="width: 140px;">
+                    </div>
+                </div>
+                <div class="row justify-content-center align-items-center mt-1">
+                    <div class="col-xl-3 hidden-left">
+                        <img src="/static/images/lounge_logo.jpg" alt="downtown diner logo" class="figure-img img-fluid mx-auto d-block mt-3 hidden-left" 
+                            style="width: 200px;">
+                    </div>
+                    <div class="col-xl-3 hidden-left">
+                        <img src="/static/images/upper_room_logo1.png" alt="downtown diner logo" class="figure-img img-fluid mx-auto d-block mt-4 
+                            hidden-left" style="width: 150px; box-shadow: 0px 5px 5px #000000;">
+                    </div>
+                    <div class="col-xl-3">
+                        <img src="/static/images/OBBD_logo2.gif" alt="downtown diner logo" class="figure-img img-fluid mx-auto d-block mt-4 
+                            hidden-right" style="width: 168px; box-shadow: 0px 5px 5px #000000;">
+                    </div>
+                </div>
+                <hr style="color: green">
+                <div class="row justify-content-center align-items-center gap-5 mt-3 mb-3">
+                    <h4 class="fw-bold text-center hidden-right" style="color:rgb(122, 232, 13); -webkit-text-stroke: .3px black;">
+                        Applications
+                    </h4>
+                    <div class="col-xl-3 hidden-left">
+                        <img src="/static/images/loadless_logo_700.gif" alt="picture of loadless user interface" class="figure-img img-fluid mx-auto d-block 
+                            hidden-right">
+                    </div>
+                    <div class="col-xl-3 mt-4 hidden-left">
+                        <h1 class="fw-bold text-center text-white hidden-left" style="font-size: 42pt; -webkit-text-stroke: .7px black;">SUN<b class="text-primary">SEIZER</b></h1>
+                    </div>
+                    <div class="col-xl-3 hidden-left">
+                        <img src="/static/images/stocksync_logo2.gif" alt="picture of stocksync application interface" class="figure-img img-fluid mx-auto d-block mt-4 
+                            hidden-right" style="width: 1500px; height: 60px;">
+                    </div>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="text-center">
+                        <button class="btn btn-sm mb-3 w-25" style="background-color: rgb(122, 232, 13);">
+                            <a href="#sect_2" class="text-dark fw-bold text-decoration-none">
+                                Explore Our Work
+                            </a>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sect_4">
+            <div class="container bg-white mt-5 mb-5 w-75" style="border: 4px solid green; overflow-x: hidden;">
+                <div class="row justify-content-center mt-3">
+                    <button type="button" class="btn btn-lg fw-bold" id="onebutt" name="button1" onclick="showWhy()">
+                        <h4 class="text-center fw-bold hidden-left" style="color:rgb(122, 232, 13); -webkit-text-stroke: .3px black;">
+                            <p class="fw-bold text-dark" style="font-size: 9pt;">Click the question below</p>
+                            Why Full Stack Digital Solutions?
+                        </h4>
+                    </button>
+                    <div class="col-xl-6 text-center fw-bold mb-3" id="whyCol" style="font-size: 16pt;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="bg-black bg-opacity-75 mt-5" style="border-top: 1px solid green;">
+            <div class="container mt-2" style="overflow: hidden;">
+                <div class="row justify-content-center">
+                    <div class="col-xl-4 text-center text-white hidden-left">
+                        <img src="/static/images/fullstack_DSDA_logo3.gif" class="figure-img img-fluid mx-auto d-block hidden-left" 
+                            style="width: 100px;">
+                        <p style="font-size: 12pt;"> 
+                            Full Stack Digital Solutions<br>
+                            Main Office<br>
+                            402-979-6833<br>
+                            Omaha, NE 68110<br>
+                        </p>
+                    </div>
+                    <div class="col-xl-4 text-center text-white hidden-left" style="font-size: 12pt;">
+                        <ul class="nav justify-content-center mt-5 gap-3 hidden-left">
+                            <li class="nav-item">
+                                <a href="/" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Home}</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="/client_services" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Client Services}</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="/creative_labs" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Creative Labs}</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="/about" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{About Us}</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="/contact" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Contact}</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="/book_consult" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Book Consultation}</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-xl-4 text-center text-white hidden-left" style="font-size: 12pt;">
+                        <ul style="list-style-type: none;">
+                            <li>
+                                <a href="mailto:fullstackdigitalsolutions@yahoo.com" class="text-decoration-none" id="email_link">
+                                    <span><i class="bi bi-envelope-fill"></i></span> fullstackdigitalsolutions@yahoo.com
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.linkedin.com/company/full-stack-digital-solutions/" target="_blank" 
+                                    class="text-decoration-none" id="linkedin_link">
+                                    <span><i class="bi bi-linkedin"></i></span> Full Stack Digital Solutions
+                                </a>
+                            </li>
+                             <li>
+                                <a href="https://www.facebook.com/profile.php?id=61595202973762" 
+                                    target="_blank" class="text-decoration-none" id="book_link">
+                                    <i class="bi bi-facebook"></i> Full Stack Digital Solutions
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.instagram.com/full_stack_digital_solutions" 
+                                    target="_blank" class="text-decoration-none" id="gram_link">
+                                    <i class="bi bi-instagram"></i> @full_stack_digital_solutions
+                                </a>
+                            </li>
+                        </ul>
+                        <br>
+                        <p class="text-center" style="font-size: 12pt;">
+                            Copyright &copy; 2026 Full Stack Digital Solutions<br>All Rights Reserved<br>
+                            Full Stack Digital Solutions is a subsidiary of RKO Media, Inc.
+                        </p>
+                    </div>
+                </div> 
+            </div>
+        </footer>
     </body>
 </html>

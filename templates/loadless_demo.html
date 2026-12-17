@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Full Stack Development Services/Creative Labs - Loadless Demonstration Page</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Full Stack Development Services is a tech company providing
+            website, web app and stand-alone app solutions for your company's needs.">
+        <meta name="keywords" content="full stack development, web development, app development, 
+            website solutions, web app solutions, stand-alone app solutions, tech company, software development,
+            programming services">
+        <meta name="robots" content="nofollow">
+        <meta name="pragma" content="no-cache">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" 
+            rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+        <link rel="stylesheet" href="{{ url_for('static', filename='dev_services.css') }}">
+        <script defer src="{{ url_for('static', filename='script.js') }}"></script>
+    </head>
+    <body style="background-color: var(--deep);">
+
+        <img src="/static/images/loadless_logo_700white.gif" alt="logo for downtown diner" class="figure-img img-fluid mx-auto d-block mt-5" 
+            style="width: 400px;">
+        <h2 class="fw-bold text-center mb-5" style="color: var(--light);">AI NEURO ASSISTANT</h2>
+        
+        <div class="container mt-1">
+            <p class="mb-3" style="color: var(--light);">
+                The creation of this app was a result of researching the daily challenges faced by people who have been diagnosed with Autism 
+                Spectrum Disorder, level 1.  The initial thought came from my own son, who also has this diagnosis, witnessing situations 
+                that he's experienced, in school and as an adult. The purpose of the app is to be a daily tool that helps them navigate the 
+                challenging areas of their lives.
+            </p>
+            <p class="mb-3" style="color: var(--light);">
+                The Loadless AI Neuro Assistant was built to target 3 main areas of daily living in which autistic individuals experience the 
+                most difficulties:
+                <ul style="color: var(--light);">
+                    <li>Cognitive Load - Dealing with the initiation and completion of daily tasks</li>
+                    <li>Social Load - Involves dealing with human interactions in a work or social setting</li>
+                    <li>Emotional &amp; Sensory Load - Dealing with intense emotions caused by being overly 
+                        stimulated due to environmental conditions
+                    </li>
+                </ul>
+            </p>
+            <p class="mb-3" style="color: var(--light);">
+                The impact to the life of an autistic individual appears as:<br>
+                <ul style="color: var(--light);">
+                    <li>Procrastination; being stuck on simple tasks</li>
+                    <li>Feelings of being "left behind" in conversations; missing social cues</li>
+                    <li>Difficulties with networking and building relationships</li>
+                    <li>Having intense emotional responses to small stressors</li>
+                </ul>
+            </p>
+
+            <p class="text-center" style="color: var(--light)">
+                Loadless AI Neuro Assistant is designed with mobile-first development in mind, to be a tool that helps autistic individuals 
+                manage the challenges they face daily. Here's how it works:  
+            </p>
+            <p class="text-center" style="color: var(--light);">
+                The user presses one of three buttons - "Calm", "Okay" or "Overwhelmed" - to input their current state of being.
+            </p>
+            <img src="/static/images/loadless/loadless_stButtons.JPG" alt="Buttons for the Loadless Neuro Assistant app"
+                class="figure-img img-fluid mx-auto d-block mb-5" style="width: 500px;"/>
+
+            <p class="text-center" style="color: var(--light);">
+                The app then prompts the user to input a brief description of what they are experiencing, which can be typed, spoken through 
+                voice-to-text, or text extracted from an image of a handwritten note or computer screen to be input.
+            </p>
+            <img src="/static/images/loadless/Loadless_input500.gif" alt="Input fields for the Loadless Neuro Assistant app"
+                class="figure-img img-fluid mx-auto d-block mb-5"/>
+
+            <p class="text-center" style="color: var(--light);">
+                The user's state and the user's description is sent through to the etd Pipeline, which then starts the 3 base prompt engines 
+                to process the input and determine the prompt engine that should respond.  Once determined, the response from one or more of 
+                the base prompt engines is sent to the fusion engine prompt which determines the final output that is sent to the user's 
+                screen.
+            </p>
+            <img src="/static/images/loadless/backend_diagram.png" alt="diagram of the backend architecture for the Loadless Neuro Assistant app"
+                class="figure-img img-fluid mx-auto d-block mb-5" style="width: 550px;"/>
+            
+            <p class="text-center" style="color: var(--light);">
+                Due to the fact that we are implementing AI functionality with mental health, there has to be a "human in the loop" 
+                to ensure that the AI is not providing harmful or dangerous advice to the user.  Therefore, Loadless possesses a Caregiver
+                Dashboard that allows a parent, caregiver, or shared living provider (SLP) to monitor the user's activity to ensure that the 
+                AI is providing safe and appropriate advice to the user.
+            </p>
+            <p class="text-start" style="color: var(--light);">
+                The Caregiver Dashboard allows the caregiver to:
+                <ul style="color: var(--light);">
+                    <li>View the user's current state and description of what they are experiencing in real-time</li>
+                    <li>View the AI's response to the user</li>
+                    <li>View which prompt engine(s) responded to the user's input</li>
+                    <li>Alerts the caregiver with red text and push notifications to their device when a dangerous situation is detected</li>
+                    <li>Alerts the caregiver with red text and push notifications if the user presses the red panic mode button</li>
+                </ul>
+            </p>
+            <div class="row justify-content-center mt-1">
+                <div class="col">
+                    <img src="static/images/loadless/backend_diagram_2.JPG" alt="diagram of the backend architecture for the Loadless Neuro Assistant app 
+                        with the Caregiver Dashboard" class="figure-img img-fluid mx-auto d-block mb-5" style="width: 550px;"/>
+                </div>
+                <div class="col">
+                    <img src="/static/images/loadless/dashboard_1.png" alt="picture of the Caregiver Dashboard in the Loadless Neuro Assistant app" 
+                        class="figure-img img-fluid mx-auto d-block mb-5" style="width: 550px; height: 565px;"/>
+                </div>
+            </div>
+        </div>
+
+        <!-- Videos -->
+        <h2 class="text-center" style="color: var(--gold);">App Demo Videos</h2>
+
+        <!-- Row 1: Cognitive -->
+        <div class="row justify-content-center mt-5 video-grid gx-3 mb-4">
+            <div class="col-xl-3 col-md-6">
+                <div class="video-wrap">
+                <video controls>
+                    <source src="/static/images/loadless/cognitive_1.mp4" type="video/mp4"/>
+                    Your browser does not support HTML5 video.
+                </video>
+                <p class="video-label">COGNITIVE LOAD — DEMO 1</p>
+                </div>
+            </div>
+            <div class="col-xl-3 col-md-6 mt-3 mt-md-0">
+                <div class="video-wrap">
+                <video controls>
+                    <source src="/static/images/loadless/social_2.mp4" type="video/mp4"/>
+                    Your browser does not support HTML5 video.
+                </video>
+                <p class="video-label">SOCIAL LOAD — DEMO 2</p>
+                </div>
+            </div>
+            <div class="col-xl-3 col-md-6 mt-3 mt-md-0">
+                <div class="video-wrap">
+                <video controls>
+                    <source src="/static/images/loadless/sensory_2.mp4" type="video/mp4"/>
+                    Your browser does not support HTML5 video.
+                </video>
+                <p class="video-label">SENSORY LOAD — DEMO 2</p>
+                </div>
+            </div>
+            </div>
+            <div class="row justify-content-center video-grid gx-3 mb-5">
+                <div class="col-xl-1 col-md-6 mt-3 mt-md-0">
+                    <div class="video-wrap">
+                    <video controls>
+                        <source src="/static/images/loadless/cognitive_2.mp4" type="video/mp4"/>
+                        Your browser does not support HTML5 video.
+                    </video>
+                    <p class="video-label">COGNITIVE LOAD — DEMO 2</p>
+                    </div>
+                </div>
+                <div class="col-xl-1 col-md-6">
+                    <div class="video-wrap">
+                    <video controls>
+                        <source src="/static/images/loadless/social_1.mp4" type="video/mp4"/>
+                        Your browser does not support HTML5 video.
+                    </video>
+                    <p class="video-label">SOCIAL LOAD — DEMO 1</p>
+                    </div>
+                </div>
+                <div class="col-xl-1 col-md-6 mt-3 mt-md-0">
+                    <div class="video-wrap">
+                    <video controls>
+                        <source src="/static/images/loadless/social_2.mp4" type="video/mp4"/>
+                        Your browser does not support HTML5 video.
+                    </video>
+                    <p class="video-label">SOCIAL LOAD — DEMO 2</p>
+                    </div>
+                </div>
+                <div class="col-xl-1 col-md-6">
+                    <div class="video-wrap">
+                    <video controls>
+                        <source src="/static/images/loadless/sensory_1.mp4" type="video/mp4"/>
+                        Your browser does not support HTML5 video.
+                    </video>
+                    <p class="video-label">SENSORY LOAD — DEMO 1</p>
+                    </div>
+                </div>
+                <div class="col-xl-1 col-md-6 mt-3 mt-md-0">
+                    <div class="video-wrap">
+                    <video controls>
+                        <source src="/static/images/loadless/sensory_2.mp4" type="video/mp4"/>
+                        Your browser does not support HTML5 video.
+                    </video>
+                    <p class="video-label">SENSORY LOAD — DEMO 2</p>
+                    </div>
+                </div>
+                <div class="col-xl-1 col-md-6">
+                    <div class="video-wrap">
+                    <video controls>
+                        <source src="/static/images/loadless/panic_1.mp4" type="video/mp4"/>
+                        Your browser does not support HTML5 video.
+                    </video>
+                    <p class="video-label">PANIC/CRISIS — DEMO</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row justify-content-center mt-5 video-grid gx-3 mb-4">
+            <div class="col-xl-6 col-md-6">
+                <p class="text-start" style="color: var(--light);">
+                    *The video below will show how the Caregiver Dashboard operates when an emergency situation occurs.  This video was made
+                    prior to the functionality of the Live Activity monitor being implemented.
+                </p>
+                <div class="video-wrap">
+                <video controls>
+                    <source src="/static/images/loadless/dashboard_1.mp4" type="video/mp4"/>
+                    Your browser does not support HTML5 video.
+                </video>
+                <p class="video-label">LOADLESS - DASHBOARD DEMO</p>
+                </div>
+            </div>
+        </div>
+        <div class="row justify-content-center mt-5 video-grid gx-3 mb-4">
+            <div class="col-xl-6 col-md-6">
+                <div class="video-wrap">
+                <video controls>
+                    <source src="/static/images/loadless/loadless_promo2.mp4" type="video/mp4"/>
+                    Your browser does not support HTML5 video.
+                </video>
+                <p class="video-label">LOADLESS PROMOTIONAL VIDEO</p>
+                </div>
+            </div>
+        </div>
+        <div class="row justify-content-center mt-3">
+            <img src="/static/images/creative_labs1-1.png" alt="diagram of the backend architecture for the Loadless Neuro Assistant app 
+                with the Caregiver Dashboard" class="figure-img img-fluid mx-auto d-block mb-5" style="width: 550px;"/>
+        </div>
+        <div class="row justify-content-center">
+            <a href="/creative_labs" class="text-decoration-none text-center" style="color: var(--gold); font-size: 18pt;">Back to Creative Labs</a>
+        </div>
+    
+    </body>
+</html>

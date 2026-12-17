@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Full Stack Development Services - Contact Page</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Full Stack Digital Solutions is a software development company providing
+            website, web app and stand-alone app solutions for your company's needs.">
+        <meta name="keywords" content="full stack development, web development, app development, 
+            website solutions, web app solutions, stand-alone app solutions, tech company, software development,
+            programming services">
+        <meta name="robots" content="nofollow">
+        <meta name="pragma" content="no-cache">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" 
+            rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+        <link rel="stylesheet" href="{{ url_for('static', filename='dev_services.css') }}">
+        <script defer src="{{ url_for('static', filename='script.js') }}"></script>
+    </head>
+    <body id="main_pages" style="overflow-x: hidden;">
+        <header>
+            <img src="/static/images/fullstack_DSDA_logo3.gif" class="figure-img img-fluid mx-auto d-block hidden-left" style="width: 300px;">
+
+            <ul class="nav justify-content-center mt-5 gap-3 hidden-left">
+                <li class="nav-item">
+                    <a href="/" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Home}</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/client_services" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Client Services}</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/creative_labs" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Creative Labs}</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/about" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{About Us}</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/contact" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Contact}</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/book_consult" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Book Consultation}</a>
+                </li>
+            </ul>
+        </header>
+
+        <section id="about_1">
+            <div class="container-fluid mt-5 bg-white w-75" style="overflow-x: hidden; border: 4px solid green;">
+                <h2 class="fw-bold text-center mt-3">Get In Touch With Us!</h2>
+                <p class="fw-bold text-center mt-3">Fill out the form below or utilize any of the listed contact information for 
+                    general communications.<br>  For specific communication, choose one of the two forms located further down on this page.
+                </p>
+                <br>
+
+                <form class="row gx-3 justify-content-center" action="mailto:fullstackdigitalsolutions@yahoo.com?subject=Website%20Feedback"
+                    method="post" enctype="text/plain">
+                    <div class="col-lg-4">
+                        <label for="firstname" class="form-label fw-bold ms-5">
+                            <strong class="text-danger">*</strong>First Name
+                        </label>
+                        <div class="mb-4 input-group">
+                            <span class="input-group-text me-1" style="background-color: transparent; border: none; background-image: url(images/anime_wood_160.gif); 
+                                background-repeat: no-repeat; background-size: 100% 100%;">
+                                <i class="bi bi-person-fill text-dark"></i>
+                            </span>
+                            <input type="text" class="form-control" name="first_name" style="border: 1px solid rgb(122, 232, 13);">
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <label for="lastname" class="form-label fw-bold ms-5">
+                            <strong class="text-danger">*</strong>Last Name
+                        </label>
+                        <div class="mb-4 input-group">
+                            <span class="input-group-text me-1" style="background-color: transparent; border: none; background-image: url(images/anime_wood_160.gif); 
+                                background-repeat: no-repeat; background-size: 100% 100%;">
+                                <i class="bi bi-person-fill text-dark"></i>
+                            </span>
+                            <input type="text" class="form-control" name="last_name" style="border: 1px solid rgb(122, 232, 13);">
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <label for="email" class="form-label fw-bold ms-5">
+                            <strong class="text-danger">*</strong>Email
+                        </label>
+                        <div class="mb-4 input-group">
+                            <span class="input-group-text me-1" style="background-color: transparent; border: none; background-image: url(images/anime_wood_160.gif); 
+                                background-repeat: no-repeat; background-size: 100% 100%;">
+                                <i class="bi bi-envelope-fill text-dark"></i>
+                            </span>
+                            <input type="text" class="form-control" name="email" style="border: 1px solid rgb(122, 232, 13);">
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <label for="phone" class="form-label fw-bold ms-5">
+                            Phone
+                        </label>
+                        <div class="mb-4 input-group">
+                            <span class="input-group-text me-1" style="background-color: transparent; border: none; background-image: url(images/anime_wood_160.gif); 
+                                background-repeat: no-repeat; background-size: 100% 100%;">
+                                <i class="bi bi-telephone-fill text-dark"></i>
+                            </span>
+                            <input type="text" class="form-control" name="phone" style="border: 1px solid rgb(122, 232, 13);">
+                                <!-- tooltip -->
+                            <span class="input-group-text ms-1" style="background-color: transparent; border: none; background-image: url(images/anime_wood_160.gif); 
+                                background-repeat: no-repeat; background-size: 100% 100%;">
+                                <span class="tt" data-bs-placement="bottom" title="If you want to be contacted by phone - not required.">
+                                    <i class="bi bi-question-circle text-dark"></i>
+                                </span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <label for="comments" class="form-label fw-bold ms-5">
+                            Questions / Concerns / Comments
+                        </label>
+                        <div class="input-group">
+                            <span class="input-group-text me-1" style="background-color: transparent; border: none; background-image: url(images/anime_wood_160.gif); 
+                                background-repeat: no-repeat; background-size: 100% 100%;">
+                                <i class="bi bi-chat-right-dots-fill text-dark"></i>
+                            </span>
+                            <textarea id="query" class="form-control" name="comment" style="height: 120px; border: 1px solid rgb(122, 232, 13);">
+                            </textarea>
+                        </div>
+                    </div>
+                    <div class="mt-1 mb-4 text-center">
+                        <button type="submit" class="btn justify-content-center text-dark" style="background-color: rgb(122, 232, 13);">
+                                Submit
+                        </button>
+                        <button type="reset" class="btn justify-content-center text-dark" style="background-color: rgb(122, 232, 13);">
+                            Reset
+                        </button>
+                    </div>
+                </form>
+
+                <div class="row justify-content-center gap-5 mt-5">
+                    <div class="col-xl-4 text-center bg-white mb-5 hidden-left" style="border: 1px solid black; box-shadow: 0px 5px 5px #000000;">
+                        <div class="custom-card h-100 d-flex flex-column">
+                            <h4 class="card-title-text fw-bold text-center mt-3 hidden-left">
+                                Full Stack Digital Solutions
+                            </h4>
+                            <p class="card-quote text-center fw-bold mt-3 hidden-left">
+                                fullstackdigitalsolutions@yahoo.com<br>
+                                jjbrown120@yahoo.com<br>
+                                Phone: 402-979-6833
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-xl-4 text-center bg-white mb-5 hidden-right" style="border: 1px solid black; box-shadow: 0px 5px 5px #000000;">
+                        <div class="custom-card h-100 d-flex flex-column">
+                            <h4 class="card-title-text fw-bold text-center mt-3 hidden-right">
+                                Social Media
+                            </h4>
+                            <p class="card-quote text-center fw-bold hidden-right">
+                                <ul class="hidden-right" style="list-style-type: none;">
+                                    <li>
+                                        <a href="https://www.linkedin.com/company/full-stack-digital-solutions/" target="_blank" 
+                                            class="text-decoration-none" id="linkedin_link_2">
+                                            <span><i class="bi bi-linkedin"></i></span> Full Stack Digital Solutions
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.facebook.com/profile.php?id=61595202973762" 
+                                            target="_blank" class="text-decoration-none" id="book_link_2">
+                                            <i class="bi bi-facebook"></i> Full Stack Digital Solutions
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.instagram.com/full_stack_digital_solutions" 
+                                            target="_blank" class="text-decoration-none" id="gram_link_2">
+                                            <i class="bi bi-instagram"></i> @full_stack_digital_solutions
+                                        </a>
+                                    </li>
+                                </ul>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about_2">
+            <div class="container-fluid px-0 mt-5 bg-white w-75" style="overflow-x: hidden; border: 4px solid green;">
+                <h2 class="fw-bold text-dark text-center">Client Services Inquiry</h2>
+                <p class="text-center">
+                    For businesses interested in website development, custom applications, SEO, maintenance<br> and other additional or extended
+                    services.
+                </p>
+                <form action="mailto:fullstackdigitalsolutions@yahoo.com?subject=Website%20Feedback" method="post" enctype="text/plain">
+                    <div class="row justify-content-center">
+                        <div class="col-xl-3 mb-3">
+                            <label for="first_name" class="form-label fw-bold">First Name:</label>
+                            <div class="input-group">
+                                <span class="input-group-text" style="border: 1px solid rgb(122, 232, 13);"><i class="bi bi-person-fill text-dark"></i></span>
+                                <input type="text" class="form-control-md" id="first_name" name="first_name" required style="border: 1px solid rgb(122, 232, 13);">
+                            </div>
+                        </div>
+                        <div class="col-xl-3 mb-3">
+                            <label for="last_name" class="form-label fw-bold">Last Name:</label>
+                            <div class="input-group">
+                                <span class="input-group-text" style="border: 1px solid rgb(122, 232, 13);"><i class="bi bi-person-fill text-dark"></i></span>
+                                <input type="text" class="form-control-md" id="last_name" name="last_name" required style="border: 1px solid rgb(122, 232, 13);">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row justify-content-center">
+                        <div class="col-xl-6 mb-3">
+                            <label for="business_name" class="form-label fw-bold">Name of Business:</label>
+                            <div class="input-group">
+                                <span class="input-group-text" style="border: 1px solid rgb(122, 232, 13);"><i class="bi bi-buildings-fill text-dark"></i></span>
+                                <input type="text" class="form-control" id="business_name" name="business_name" required style="border: 1px solid rgb(122, 232, 13);">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row justify-content-center">
+                        <div class="col-xl-6 mb-3">
+                            <label for="email" class="form-label fw-bold">Email address:</label>
+                            <div class="input-group">
+                                <span class="input-group-text" style="border: 1px solid rgb(122, 232, 13);"><i class="bi bi-envelope-fill text-dark"></i></span>
+                                <input type="email" class="form-control" id="email" name="email" required style="border: 1px solid rgb(122, 232, 13);">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row justify-content-center">
+                        <div class="col-xl-6 mb-3">
+                            <label for="service_interest" class="form-label fw-bold">Service Interested In:</label>
+                            <div class="input-group">
+                                <span class="input-group-text" style="border: 1px solid rgb(122, 232, 13);"><i class="bi bi-cloud-download-fill text-dark"></i></span>
+                                <input type="text" class="form-control" id="service_interest" name="service_interest" required style="border: 1px solid rgb(122, 232, 13);">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row justify-content-center">
+                        <div class="col-xl-6 mb-3">
+                            <label for="project_details" class="form-label fw-bold">Project Details (Briefly describe your project):</label>
+                            <div class="input-group">
+                                <span class="input-group-text" style="border: 1px solid rgb(122, 232, 13);"><i class="bi bi-chat-left-text-fill text-dark"></i></span>
+                                <textarea class="form-control" id="project_details" name="project_details" rows="4" required style="border: 1px solid rgb(122, 232, 13);"></textarea>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row justify-content-center">
+                        <div class="col-xl-3 mb-3">
+                            <label for="budget" class="form-label fw-bold">Estimated Budget (optional):</label>
+                            <div class="input-group">
+                                <span class="input-group-text" style="border: 1px solid rgb(122, 232, 13);"><i class="bi bi-currency-dollar text-dark"></i></span>
+                                <input type="text" class="form-control" id="budget" name="budget" placeholder="$0.00" style="border: 1px solid rgb(122, 232, 13);">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row justify-content-center">
+                        <div class="col-xl-3 mb-3">
+                            <button type="submit" class="btn btn-sm" style="background-color: rgb(122, 232, 13);">Submit Inquiry</button>
+                            <button type="reset" class="btn btn-sm" style="background-color: rgb(122, 232, 13);">Clear</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section id="about_3">
+            <div class="container-fluid px-0 mt-5 bg-white w-75" style="overflow-x: hidden; border: 4px solid green;">
+                <h2 class="fw-bold text-dark text-center">Creative Labs Inquiry</h2>
+                <p class="text-center">
+                    For product demos, beta testing, collaborations, partnerships, SaaS licensing and software purchases.
+                </p>
+                <form action="mailto:fullstackdigitalsolutions@yahoo.com?subject=Website%20Feedback" method="post" enctype="text/plain">
+                    <div class="row justify-content-center">
+                        <div class="col-xl-3 mb-3">
+                            <label for="first_name" class="form-label fw-bold">First Name:</label>
+                            <div class="input-group">
+                                <span class="input-group-text" style="border: 1px solid rgb(122, 232, 13);"><i class="bi bi-person-fill text-dark"></i></span>
+                                <input type="text" class="form-control-md" id="first_name" name="first_name" required style="border: 1px solid rgb(122, 232, 13);">
+                            </div>
+                        </div>
+                        <div class="col-xl-3 mb-3">
+                            <label for="last_name" class="form-label fw-bold">Last Name:</label>
+                            <div class="input-group">
+                                <span class="input-group-text" style="border: 1px solid rgb(122, 232, 13);"><i class="bi bi-person-fill text-dark"></i></span>
+                                <input type="text" class="form-control-md" id="last_name" name="last_name" required style="border: 1px solid rgb(122, 232, 13);">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row justify-content-center">
+                        <div class="col-xl-6 mb-3">
+                            <label for="operation" class="form-label fw-bold">Operating As:</label>
+                            <div class="input-group">
+                                <span class="input-group-text" style="border: 1px solid rgb(122, 232, 13);"><i class="bi bi-check2-square fw-bold"></i></span>
+                                <select class="form-select" id="operation_select" name="operations" required style="border: 1px solid rgb(122, 232, 13);">
+                                    <option selected>Select option</option>
+                                    <option value="Developer">Developer</option>
+                                    <option value="Business Owner">Business Owner</option>
+                                    <option value="Researching Info">Researching Info</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row justify-content-center">
+                        <div class="col-xl-6 mb-3">
+                            <label for="business_name" class="form-label fw-bold">Name of Business (if operating as business):</label>
+                            <div class="input-group">
+                                <span class="input-group-text" style="border: 1px solid rgb(122, 232, 13);"><i class="bi bi-buildings-fill text-dark"></i></span>
+                                <input type="text" class="form-control" id="name_business" name="name_business" required style="border: 1px solid rgb(122, 232, 13);">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row justify-content-center">
+                        <div class="col-xl-6 mb-3">
+                            <label for="email" class="form-label fw-bold">Email address:</label>
+                            <div class="input-group">
+                                <span class="input-group-text" style="border: 1px solid rgb(122, 232, 13);"><i class="bi bi-envelope-fill text-dark"></i></span>
+                                <input type="email" class="form-control" id="email" name="email" required style="border: 1px solid rgb(122, 232, 13);">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row justify-content-center">
+                        <div class="col-xl-6 mb-3">
+                            <label for="inquiry_details" class="form-label fw-bold">Reason for Inquiry:</label>
+                            <div class="input-group">
+                                <span class="input-group-text" style="border: 1px solid rgb(122, 232, 13);"><i class="bi bi-question-diamond-fill text-dark"></i></span>
+                                <textarea class="form-control" id="inquiry_details" name="inquiry_details" rows="4" required style="border: 1px solid rgb(122, 232, 13);"></textarea>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row justify-content-center">
+                        <div class="col-xl-3 mb-3">
+                            <button type="submit" class="btn btn-sm" style="background-color: rgb(122, 232, 13);">Submit Inquiry</button>
+                            <button type="reset" class="btn btn-sm" style="background-color: rgb(122, 232, 13);">Clear</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <div class="container mt-5" style="overflow-x: hidden;">
+                <div class="row justify-content-center">
+                    <div class="col-xl-4 text-center fw-bold bg-white hidden-left" style="border: 4px solid green;">
+                        <a href="/book_consult" class="text-decoration-none text-success hidden-right">
+                            If you're ready to build, book a consultation with us today!
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="bg-black bg-opacity-75 mt-5" style="border-top: 1px solid green;">
+            <div class="container mt-2" style="overflow: hidden;">
+                <div class="row justify-content-center">
+                    <div class="col-xl-4 text-center text-white hidden-left">
+                        <img src="/static/images/fullstack_DSDA_logo3.gif" class="figure-img img-fluid mx-auto d-block hidden-left" 
+                            style="width: 100px;">
+                        <p style="font-size: 12pt;"> 
+                            Full Stack Digital Solutions<br>
+                            Main Office<br>
+                            402-979-6833<br>
+                            Omaha, NE 68110<br>
+                        </p>
+                    </div>
+                    <div class="col-xl-4 text-center text-white hidden-left" style="font-size: 12pt;">
+                        <ul class="nav justify-content-center mt-5 gap-3 hidden-left">
+                            <li class="nav-item">
+                                <a href="/" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Home}</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="/client_services" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Client Services}</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="/creative_labs" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Creative Labs}</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="/about" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{About Us}</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="/contact" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Contact}</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="/book_consult" class="nav-link text-decoration-none bg-black border border-warning rounded-5 hidden-left">{Book Consultation}</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-xl-4 text-center text-white hidden-left" style="font-size: 12pt;">
+                        <ul style="list-style-type: none;">
+                            <li>
+                                <a href="mailto:fullstackdigitalsolutions@yahoo.com" class="text-decoration-none" id="email_link">
+                                    <span><i class="bi bi-envelope-fill"></i></span> fullstackdigitalsolutions@yahoo.com
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.linkedin.com/company/full-stack-digital-solutions/" target="_blank" 
+                                    class="text-decoration-none" id="linkedin_link">
+                                    <span><i class="bi bi-linkedin"></i></span> Full Stack Digital Solutions
+                                </a>
+                            </li>
+                             <li>
+                                <a href="https://www.facebook.com/profile.php?id=61595202973762" 
+                                    target="_blank" class="text-decoration-none" id="book_link">
+                                    <i class="bi bi-facebook"></i> Full Stack Digital Solutions
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.instagram.com/full_stack_digital_solutions" 
+                                    target="_blank" class="text-decoration-none" id="gram_link">
+                                    <i class="bi bi-instagram"></i> @full_stack_digital_solutions
+                                </a>
+                            </li>
+                        </ul>
+                        <br>
+                        <p class="text-center" style="font-size: 12pt;">
+                            Copyright &copy; 2026 Full Stack Digital Solutions<br>All Rights Reserved<br>
+                            Full Stack Digital Solutions is a subsidiary of RKO Media, Inc.
+                        </p>
+                    </div>
+                </div> 
+            </div>
+        </footer>
+    </body>
+</html>
